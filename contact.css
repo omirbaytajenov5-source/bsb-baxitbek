@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffacd;
+}
+
+header {
+    background-color: #ff9900;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: black;
+}
+
+.form-section {
+    text-align: center;
+    margin-top: 30px;
+}
+
+form {
+    display: inline-block;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input, textarea {
+    display: block;
+    width: 250px;
+    margin: 10px 0;
+    padding: 8px;
+}
+
+button {
+    background-color: #ff9900;
+    color: white;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #cc7a00;
+}
